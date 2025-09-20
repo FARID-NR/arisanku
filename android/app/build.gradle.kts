@@ -7,8 +7,8 @@ plugins {
 
 android {
     namespace = "com.example.arisanku"
-    compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    compileSdkVersion = "android-35"
+    ndkVersion = "27.0.12077973"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
